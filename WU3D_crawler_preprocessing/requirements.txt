@@ -26,7 +26,7 @@ cycler==0.10.0
 decorator==4.4.2
 defusedxml==0.6.0
 diff-match-patch==20181111
-docutils==0.15.2
+docutils==0.23.1
 entrypoints==0.3
 flake8==3.7.9
 future==0.18.2
